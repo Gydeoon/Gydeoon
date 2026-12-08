@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="gyde. — code, games, and quiet obsessions. Ivory flowers and butterflies beside Ryōshū, on black with a muted red accent." />
+  <img src="assets/banner.jpg" width="100%" alt="gyde. — code, game, and some bullshi. Ivory flowers and butterflies beside Ryōshū, on black with a muted red accent." />
 </p>
 
 <p align="center">
-  <b>i make things for the things i like.</b><br />
-  small web projects, games, and whatever holds my attention.
+  <b>code, game, and some bullshi.</b>
 </p>
 
 <p align="center">
