@@ -17,7 +17,7 @@
 
 <p>
   <b><a href="https://github.com/Gydeoon/chess-helper">01 / chess-helper</a></b> &nbsp; · &nbsp; JavaScript<br />
-  A place to study, play, and overthink the next move. Browser chess with Stockfish analysis, opening lessons, and puzzles.<br />
+  Browser chess with Stockfish analysis, opening lessons, and puzzles.<br />
   <sub><a href="https://gydeoon.github.io/chess-helper/">open the board ↗</a> &nbsp; / &nbsp; <a href="https://github.com/Gydeoon/chess-helper">source</a></sub>
 </p>
 
@@ -43,12 +43,13 @@
 <details>
   <summary>off the clock</summary>
   <br />
-  <p>osu!, valorant, project moon. one more try, apparently.</p>
+  <p>osu!, valorant, ,uma musume, project moon and many more.</p>
   <img src="assets/off-the-clock.jpg" width="240" alt="A quiet rural path at dusk, captioned: Ion even care cuh." />
 </details>
 
 <details>
   <summary>art credits</summary>
   <br />
-  <p>Ryōshū / Spider Bud illustration: <b>carol0905</b> (artist credited in the supplied filename). Characters belong to Project Moon. The floral image and meme were supplied as visual references; their original creators are currently unidentified. Banner composition and typography were made for this profile.</p>
+  <p>Ryōshū / Spider Bud illustration: <b>carol0905</b> (artist credited in the supplied filename). Characters belong to Project Moon.
+  </p>
 </details>
