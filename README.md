@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>code, game, and some bullshi.</b>
-</p>
+  <b>i make things for the things i like.</b><br />
+  small web projects, games, and whatever holds my attention.
 
 <p align="center">
   <code>JavaScript</code> &nbsp; <code>PHP</code> &nbsp; <code>Laravel</code> &nbsp; <code>HTML / CSS</code>
