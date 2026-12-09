@@ -5,6 +5,7 @@
 <p align="center">
   <b>i make things for the things i like.</b><br />
   small web projects, games, and whatever holds my attention.
+</p>
 
 <p align="center">
   <code>JavaScript</code> &nbsp; <code>PHP</code> &nbsp; <code>Laravel</code> &nbsp; <code>HTML / CSS</code>
@@ -21,9 +22,9 @@
 </p>
 
 <p>
-  <b><a href="https://github.com/Gydeoon/tracen">02 / tracen</a></b> &nbsp; · &nbsp; PHP<br />
-  A character and trainee management project, inspired by Uma Musume.<br />
-  <sub><a href="https://github.com/Gydeoon/tracen">source ↗</a></sub>
+  <b><a href="https://github.com/Gydeoon/osu-overlay">02 / osu-overlay</a></b> &nbsp; &middot; &nbsp; TypeScript<br />
+  Lightweight Now Playing and key overlays for osu! stable and OBS, with customizable colors, key trails, and live beatmap info via tosu.<br />
+  <sub><a href="https://github.com/Gydeoon/osu-overlay">source &#8599;</a></sub>
 </p>
 
 <br />
